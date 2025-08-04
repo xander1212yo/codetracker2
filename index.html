@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leetmetric</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">📈 CodeTrackerr#2</h1>
+
+    <section class="input-section">
+      <label for="input-user" class="input-label">Enter LeetCode Username:</label>
+      <div class="input-group">
+        <input type="text" id="input-user" placeholder="e.g. johndoe123" />
+        <button class="btn" id="search">Search</button>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="progress-chart easy">
+        <div class="circle easyprogress"><span>Easy</span></div>
+      </div>
+      <div class="progress-chart medium">
+        <div class="circle mediumprogress"><span>Medium</span></div>
+      </div>
+      <div class="progress-chart hard">
+        <div class="circle hardprogress"><span>Hard</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="card"></section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

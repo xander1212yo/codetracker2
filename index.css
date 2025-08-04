@@ -1,0 +1,118 @@
+:root {
+  --bg-color: purple;
+  --container-bg: #0eefba;
+  --primary-color: #4a90e2;
+  --text-color: #0c0225;
+  --card-bg: #2f3e46;
+  --circle-bg: conic-gradient(#98c379 var(--progress-degree, 0%), #ccc 0%);
+  --circle-size: 140px;
+  --border-radius: 8px;
+  --transition-speed: 0.3s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--text-color);
+}
+
+.container {
+  background-color: var(--container-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-label {
+  font-weight: 600;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#input-user {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color var(--transition-speed);
+}
+
+.btn:hover {
+  background-color: #357ab8;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.progress-chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: var(--circle-size);
+  height: var(--circle-size);
+  border-radius: 50%;
+background:conic-gradient( rgb(152, 175, 129) var(--progress-degree,0%),#375b43 0%);
+border: 4px solid rgb(48, 145, 79);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+  transition: background 0.5s ease-in-out;
+}
+
+.card {
+  background-color: var(--card-bg);
+  color: white;
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  line-height: 1.6;
+}
